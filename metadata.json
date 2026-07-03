@@ -1,0 +1,6 @@
+{
+  "name": "NTPlan Solutions",
+  "description": "Premium enterprise IT infrastructure solutions, cloud, security, virtualization, and managed IT services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
